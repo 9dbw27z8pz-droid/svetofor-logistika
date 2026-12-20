@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Светофор · Отдел логистики</title>
+<link rel="stylesheet" href="style.css"><script defer src="script.js"></script>
+</head><body>
+<header><div class="wrap"><strong><i></i>Светофор</strong>
+<nav><button data-page="0">Сводка отдела</button><button data-page="1">Ввод данных</button><button data-page="2">Правила</button></nav>
+<button id="mode"></button></div></header>
+<main class="wrap">
+<div class="top"><div><small id="context"></small><h1></h1></div>
+<div class="actions"><input id="month" type="month" min="1900-01" max="9999-12" required aria-label="Отчётный месяц"><button id="action" class="primary"></button></div></div>
+<p id="notice" role="alert"></p>
+<div id="view"></div>
+<footer>Данные хранятся в этом браузере отдельно для каждого месяца. Демо и рабочие данные независимы.</footer>
+</main></body></html>
